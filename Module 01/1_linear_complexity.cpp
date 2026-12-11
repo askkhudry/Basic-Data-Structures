@@ -9,6 +9,10 @@ int main()
     {
         cout << i << endl;
     }
+    for (int i = 0; i < n; i += 2) // complexity O(n);karon n line poriman kaj hocche
+    {
+        cout << i << endl;
+    }
 
     return 0; // complexity O(1);
 }
