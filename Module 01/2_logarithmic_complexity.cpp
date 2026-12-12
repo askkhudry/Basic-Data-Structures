@@ -13,9 +13,5 @@ int main()
     {
         cout << i << endl;
     }
-    for (int i = 1; i * i < n; i++)
-    {
-        cout << i << endl;
-    }
     return 0;
 }
