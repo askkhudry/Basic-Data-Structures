@@ -1,0 +1,10 @@
+n = 1000;
+
+constant complexity         -> O(1);1
+logarithmic complexity      -> O(log(n));10
+square complexity           -> O(sqrt(n));32
+linear complexity           -> O(n);1000
+linearithmic complexity     -> O(nlog(n));10000
+quadritic complexity        -> O(n*n);1000000
+
+sort(a,a+n) complexity = O(nlogn);
