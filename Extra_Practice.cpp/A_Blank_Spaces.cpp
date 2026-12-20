@@ -1,0 +1,37 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int t;
+    cin >> t;
+    while (t--)
+    {
+        int n;
+        cin >> n;
+        int a[n];
+        for (int i = 0; i < n; i++)
+        {
+            cin >> a[i];
+        }
+        int max = 0;
+        int blank = 0;
+        
+        for (int i = 0; i < n; i++)
+        {
+            if(a[i] == 0)
+            {
+                blank++;
+                if(max<blank)
+                {
+                    max = blank;
+                }
+            }
+            else
+            {
+                blank = 0;
+            }
+        }
+        cout<<max<<endl;
+    }
+    return 0;
+}
