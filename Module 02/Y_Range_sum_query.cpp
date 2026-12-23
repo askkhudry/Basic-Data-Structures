@@ -11,28 +11,20 @@ int main()
         cin >> a[i];
     }
 
-    vector<long long> v(n + 1);
+    vector<long long> pre(n + 1);
     long long sum = 0;
-
     for (int i = 1; i <= n; i++)
     {
         sum += a[i];
-        v[i] = sum; // prefix sum
+        pre[i] = sum;
     }
 
-    // for (int i = 0; i < n; i++)
-    // {
-    //     cout << v[i] << " ";
-    // }
-
-    v[0] = 0;
     while (q--)
     {
         int l, r;
         cin >> l >> r;
-        long long sum_l_to_r = v[r] - v[l - 1];
-        cout << sum_l_to_r << endl;
+        long long sum = pre[r] - pre[l - 1];
+        cout << sum << endl;
     }
-
     return 0;
 }
