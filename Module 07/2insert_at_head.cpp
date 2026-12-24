@@ -27,9 +27,15 @@ void print_forward(Node *head)
     cout << endl;
 }
 
-void insert_at_head(Node *&head, int val)
+void insert_at_head(Node *&head, Node *&tail, int val)
 {
     Node *newnode = new Node(val);
+    if (head == NULL)
+    {
+        head = newnode;
+        tail = newnode;
+        return;
+    }
     newnode->next = head;
     head->prev = newnode;
     head = newnode;
@@ -47,7 +53,7 @@ int main()
     a->next = tail;
     tail->prev = a;
 
-    insert_at_head(head, 100);
+    insert_at_head(head, tail, 100);
     print_forward(head);
     return 0;
 }
