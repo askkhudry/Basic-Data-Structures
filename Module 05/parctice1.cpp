@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-
+int cnt = 0;
 class Node
 {
 public:
@@ -16,14 +16,13 @@ public:
 
 void count_linked_list(Node *head)
 {
-    int count = 0;
     Node *temp = head;
     while (temp != NULL)
     {
-        count++;
+        cnt++;
         temp = temp->next;
     }
-    cout << count << endl;
+    cout << cnt << endl;
 }
 
 int main()
